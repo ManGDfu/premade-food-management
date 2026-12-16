@@ -1,0 +1,5 @@
+* text=auto
+*.sql text eol=lf
+*.html text eol=lf
+*.png binary
+index.html linguist-generated=true

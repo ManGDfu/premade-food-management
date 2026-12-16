@@ -1,0 +1,22 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Python and Node dependencies and build output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Editor and operating system files
+.cursor/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
